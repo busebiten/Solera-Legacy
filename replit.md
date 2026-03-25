@@ -48,6 +48,18 @@ Every package extends `tsconfig.base.json` which sets `composite: true`. The roo
 - `pnpm run build` — runs `typecheck` first, then recursively runs `build` in all packages that define it
 - `pnpm run typecheck` — runs `tsc --build --emitDeclarationOnly` using project references
 
+## Artifacts
+
+### `artifacts/solera-yachts` (`@workspace/solera-yachts`)
+
+Premium React + Vite website for Solera Yachts luxury boat brand.
+
+- **Pages**: Home (hero, vision, emotional sections), Series (Solera 32 specs + gallery), Contact (form + info)
+- **Stack**: React, Vite, Tailwind CSS, Framer Motion, React Hook Form, TanStack Query
+- **Backend**: Contact form posts to `POST /api/contact`, stores submissions in PostgreSQL `contacts` table
+- **Images**: AI-generated hero, series, and gallery images in `public/images/`
+- **Design**: Deep navy + white luxury palette, scroll animations, fixed transparent navbar
+
 ## Packages
 
 ### `artifacts/api-server` (`@workspace/api-server`)

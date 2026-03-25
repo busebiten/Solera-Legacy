@@ -1,0 +1,31 @@
+packages:
+  "framer-motion": "For smooth scroll animations and page transitions"
+  "react-hook-form": "For form state management"
+  "@hookform/resolvers": "For form validation with zod"
+  "zod": "For schema validation"
+  "clsx": "For class name merging"
+  "tailwind-merge": "For merging tailwind classes safely"
+
+images:
+  - path: "artifacts/solera-yachts/public/images/home-hero.png"
+    description: "Cinematic wide shot of deep navy ocean water with subtle sunlight reflecting, ultra luxury moody atmosphere, dark aesthetic"
+    aspect_ratio: "16:9"
+  - path: "artifacts/solera-yachts/public/images/series-hero.png"
+    description: "Aerial top down view of a sleek silver and teak wood luxury tender boat cutting through dark blue water, minimal, photorealistic"
+    aspect_ratio: "16:9"
+  - path: "artifacts/solera-yachts/public/images/gallery-1.png"
+    description: "Close up macro shot of polished aluminum and premium teak wood decking, bright sunny luxury atmosphere"
+    aspect_ratio: "3:4"
+  - path: "artifacts/solera-yachts/public/images/gallery-2.png"
+    description: "Minimalist luxury yacht interior detail, crisp white leather and polished chrome, elegant lighting"
+    aspect_ratio: "3:4"
+  - path: "artifacts/solera-yachts/public/images/gallery-3.png"
+    description: "Abstract wake of a fast boat in deep blue water, high contrast, elegant, dynamic"
+    aspect_ratio: "3:4"
+  - path: "artifacts/solera-yachts/public/images/gallery-4.png"
+    description: "Detailed shot of a sleek steering wheel and dashboard on a luxury tender boat, soft natural lighting"
+    aspect_ratio: "3:4"
+
+notes:
+  - Using generated images combined with navy gradient overlays for the premium feel
+  - Using @workspace/api-client-react for API hooks

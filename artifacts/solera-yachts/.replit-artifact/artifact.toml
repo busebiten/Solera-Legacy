@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Solera Yachts"
+version = "1.0.0"
+id = "artifacts/solera-yachts"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18570
+
+[services.development]
+run = "pnpm --filter @workspace/solera-yachts run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/solera-yachts", "run", "build" ]
+publicDir = "artifacts/solera-yachts/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18570"
+BASE_PATH = "/"
